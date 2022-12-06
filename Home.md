@@ -1,3 +1,3 @@
-#MonkeyTypeBot 
+#MONKEYTYPE BOT
 
-Simply, a fast typing bot...⌨️
+Simply, a typing bot for the monkeytype site...⌨️. Written for fun..
